@@ -1,0 +1,11 @@
+target/
+*.class
+*.ser
+*_assignment.txt
+*_grade.txt
+
+nbproject/private/
+
+dist/
+
+build/
