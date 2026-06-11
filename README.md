@@ -24,12 +24,12 @@ A console-based Learning Management System developed using Java and Object-Orien
 - Serialization
 
 ## Project Structure
-
+``` 
 src/
 ├── model
 ├── service
 ├── utility
-
+```
 ## Future Improvements
 
 - JavaFX GUI
